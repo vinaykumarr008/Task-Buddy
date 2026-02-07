@@ -1,6 +1,5 @@
 # 🤖 TaskBuddy - Your Digital Task-Taming Sidekick
 
-![TaskBuddy Banner](https://via.placeholder.com/800x200/667eea/ffffff?text=TaskBuddy+-+Your+Digital+Task-Taming+Sidekick)
 
 **TaskBuddy** isn't just another todo app - it's your fun, friendly, and motivational task management companion! Built with modern fullstack technologies, TaskBuddy turns boring task management into an exciting productivity adventure.
 
@@ -34,7 +33,7 @@
 
 ## 🎥 Preview
 
-![TaskBuddy Screenshot](https://via.placeholder.com/600x400/764ba2/ffffff?text=TaskBuddy+Screenshot+Preview)
+![TaskBuddy Screenshot](task_buddy.png)
 
 > *"Hey Buddy! Ready to boss around some tasks?"* - TaskBuddy's welcome message
 
