@@ -69,24 +69,24 @@ CREATE DATABASE todo_db;
 -- That's it! TaskBuddy handles the rest automatically
 ```
 ### 2. Backend Setup
-# Navigate to backend folder
+Navigate to backend folder
 cd backend
 
-# Update database credentials
-# Edit: src/main/resources/application.properties
-# Set your MySQL username and password
+Update database credentials
+Edit: src/main/resources/application.properties
+Set your MySQL username and password
 
-# Run the backend
+Run the backend
 mvn spring-boot:run
 
 ### 3. Frontend Setup
-# Navigate to frontend folder
+Navigate to frontend folder
 cd frontend
 
-# Install dependencies
+Install dependencies
 npm install
 
-# Start the React app
+Start the React app
 npm start
 
 ### 🛠️ Technologies Used
